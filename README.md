@@ -1,59 +1,31 @@
-<div align="center">
+<img src="tiles.svg" width="100%" alt="">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:14b8a6&height=180&section=header&text=Zain&fontSize=60&fontColor=ffffff&fontAlignY=38" />
+# Muhammad Zain
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=Building+secure+web+platforms;Security+automation+%26+SOC+tooling;Founder+%40+Cygnus+Ventures" alt="Typing SVG" />
-</a>
+I build web platforms and security tools. I study cybersecurity at Air University Multan, and I founded Cygnus Ventures.
 
-</div>
+Most of my time goes into **PhishSlayer**, a security operations platform in development. AI agents triage and investigate each alert, and a person approves the response.
 
----
+## Security
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Veto Ops](https://github.com/mzain2004/Veto-Ops) | Holds the infrastructure changes an AI agent asks for until a person approves them | Python, MCP |
+| [DeFi SOC](https://github.com/mzain2004/DeFi-SOC) | Watches DeFi protocols and checks that their balances still add up | Rust, Next.js |
 
-### About
-Cybersecurity student at Air University Multan and founder of Cygnus Ventures. I build full-stack web platforms and security tooling.
+## Web
 
-- Web development: full-stack apps and APIs
-- Security operations: SOC automation, threat intel
-- Web security: hardening, auditing, secure architecture
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Spotter ELD](https://github.com/mzain2004/Spotter-AI-FullStack-Assesment) | Plans truck trips within the US driving-hour rules and fills in the log sheets | Django, React |
+| [Portfolio](https://github.com/mzain2004/Portfolio) | The code of [mzain.me](http://mzain.me) | Next.js |
+| [News portal](https://github.com/mzain2004/Dynamic-News-Portal) | Shows the latest headlines by topic | JavaScript |
+| [Stock list](https://github.com/mzain2004/CRUD-App-PHP) | Adds, edits and removes items in a database | PHP, MySQL |
 
-</td>
-<td width="50%" valign="top">
+## Smaller things
 
-### Current Focus
-**PhishSlayer**: an autonomous agentic SOC platform with L1/L2/L3 AI analyst chains.
+[Calculator](https://github.com/mzain2004/Animated-Calculator-UI), [to-do list](https://github.com/mzain2004/ToDo-App-JS), [terminal page](https://github.com/mzain2004/Terminal-UI-Project), [Spotify clone](https://github.com/mzain2004/Spotify-UI-Clone) and [Air University website clone](https://github.com/mzain2004/AirUniversity-Frontend-UI-Clone-Educational-Project), all in plain HTML, CSS and JavaScript.
 
-Open to hackathon teams, security research, and interesting web projects.
+## Contact
 
-</td>
-</tr>
-</table>
-
-### Skills
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,django,fastapi,postgres,mongodb,redis,docker,kubernetes,aws,git,github&theme=dark" />
-</p>
-
-### GitHub Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mzain2004&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=14b8a6&icon_color=14b8a6&text_color=d1d5db" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mzain2004&theme=transparent&hide_border=true&layout=compact&title_color=14b8a6&text_color=d1d5db" />
-</p>
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mzain2004&theme=github_dark" />
-</p>
-
-### Connect
-
-<p>
-  <a href="https://linkedin.com/in/mzain-founder"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-  <a href="https://medium.com/@mzain2004"><img src="https://skillicons.dev/icons?i=medium" /></a>
-  <a href="mailto:m.zain04@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-</p>
+I'm open to hackathon teams, security research and web projects. Write to me on [LinkedIn](https://linkedin.com/in/mzain-founder) or by [email](mailto:m.zain04@hotmail.com). I also write on [Medium](https://medium.com/@mzain2004).
